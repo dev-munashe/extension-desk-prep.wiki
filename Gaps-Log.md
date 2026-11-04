@@ -31,3 +31,4 @@ Everything that came up wrong, unclear or missing, so review time goes where it'
 |---|---|---|
 | Issue #7 (live-review prep) has nothing ticked | Work through practice changes 1 to 5 on local branches | [ ] |
 | Mock reviews need someone to play the judge | Printed question cards and "new requirement" cards, plus a stopwatch | [ ] |
+| **Which theme did we pick?** Nothing in the repo or the submitted description names it (closest fit: climate-smart advisory) | Ask Brighton what was chosen on the submission form | [ ] |

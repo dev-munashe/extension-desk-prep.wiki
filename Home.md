@@ -46,7 +46,7 @@ On top of that, a finished page explains *why* things work the way they do. It h
 
 | # | Page | Status | What it gives you |
 |---|---|---|---|
-| 1 | The brief and how we're scored | _(not started)_ | The rules, what disqualifies, the 100 points |
+| 1 | **[The Brief](The-Brief)** | **Done** | The rules, what disqualifies, the 100 points |
 | 2 | Glossary | _(not started)_ | AI words and data words, in one sentence each |
 | 3 | **[Code Tour](Code-Tour)** | **Started** | One household, from typing the command to the audit log line. **This is your 10-minute walkthrough** |
 | 4 | Data layer | _(not started)_ | The 5 CSV files, real vs made up, the season assumption |
@@ -56,7 +56,7 @@ On top of that, a finished page explains *why* things work the way they do. It h
 | 8 | Officer gate and audit log | _(not started)_ | The pause, the decision, the one-transaction rule |
 | 9 | Evals and the unfixed failure | _(not started)_ | The 11 tasks, six runs, the prompt-injection failure |
 | 10 | Practice changes 1–5 | _(not started)_ | Step-by-step changes, easy to hard, for the live review |
-| 11 | Judge questions bank | _(not started)_ | Questions with short, true answers |
+| 11 | **[Judge Questions](Judge-Questions)** | **Done** | Questions with short, true answers |
 | 12 | **[Running It on Your Laptop](Running-It-On-Your-Laptop)** | **Done** | Setup, commands, timings on Munashe's laptop |
 | — | **[Gaps Log](Gaps-Log)** | **Live** | Everything that came up wrong or unclear, so review time goes where it's needed |
 
@@ -86,3 +86,4 @@ Rate yourself honestly after each session. The aim is to be at **"can explain it
 | 30 Oct – 1 Nov | Two full passes through the deck, focusing on words and the big picture |
 | 2 Nov | Laptop set up: uv, Ollama, `qwen2.5:7b`. **All 138 tests pass. First demo run worked end to end (12.7 min)** |
 | 3 Nov | Wiki started: Home, Code Tour, Running It, Gaps Log |
+| 4 Nov | Finished round 1 of the Code Tour (about 40–50% understanding). Wrote The Brief and Judge Questions. Next: Code Tour self-check from memory, then practice changes hands-on |

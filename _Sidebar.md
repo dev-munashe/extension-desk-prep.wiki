@@ -1,8 +1,8 @@
 **[[Home]]**
 
 **Learn the system**
-- [[Code Tour|Code-Tour]]
-- 1 · The brief _(not started)_
+- [[1 · The Brief|The-Brief]]
+- [[3 · Code Tour|Code-Tour]]
 - 2 · Glossary _(not started)_
 - 4 · Data layer _(not started)_
 - 5 · MCP server _(not started)_
@@ -13,7 +13,7 @@
 
 **Practise**
 - 10 · Practice changes _(not started)_
-- 11 · Judge questions _(not started)_
+- [[11 · Judge Questions|Judge-Questions]]
 - [[Running It on Your Laptop|Running-It-On-Your-Laptop]]
 
 **Track**
