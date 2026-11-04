@@ -47,14 +47,14 @@ On top of that, a finished page explains *why* things work the way they do. It h
 | # | Page | Status | What it gives you |
 |---|---|---|---|
 | 1 | **[The Brief](The-Brief)** | **Done** | The rules, what disqualifies, the 100 points |
-| 2 | Glossary | _(not started)_ | AI words and data words, in one sentence each |
+| 2 | **[Glossary](Glossary)** | **Done** | AI words and data words, in one sentence each |
 | 3 | **[Code Tour](Code-Tour)** | **Started** | One household, from typing the command to the audit log line. **This is your 10-minute walkthrough** |
-| 4 | Data layer | _(not started)_ | The 5 CSV files, real vs made up, the season assumption |
-| 5 | MCP server and the 7 tools | _(not started)_ | Every tool, what it returns, why none can send |
-| 6 | The agent (LangGraph graph) | _(not started)_ | Every box and arrow in the graph |
-| 7 | Citation checks | _(not started)_ | Check 1 (did you look it up?) vs check 2 (is it about them?) |
-| 8 | Officer gate and audit log | _(not started)_ | The pause, the decision, the one-transaction rule |
-| 9 | Evals and the unfixed failure | _(not started)_ | The 11 tasks, six runs, the prompt-injection failure |
+| 4 | **[Data Layer](Data-Layer)** | **Done** | The 5 CSV files, real vs made up, the season assumption |
+| 5 | **[MCP Server and the 7 Tools](MCP-Server)** | **Done** | Every tool, what it returns, why none can send |
+| 6 | **[The Agent Graph](Agent-Graph)** | **Done** | Every box and arrow in the graph |
+| 7 | **[Citation Checks](Citation-Checks)** | **Done** | Check 1 (did you look it up?) vs check 2 (is it about them?) |
+| 8 | **[Officer Gate and Audit Log](Officer-Gate)** | **Done** | The pause, the decision, the one-transaction rule |
+| 9 | **[Evals and the Unfixed Failure](Evals)** | **Done** | The 11 tasks, six runs, the prompt-injection failure |
 | 10 | Practice changes 1–5 | _(not started)_ | Step-by-step changes, easy to hard, for the live review |
 | 11 | **[Judge Questions](Judge-Questions)** | **Done** | Questions with short, true answers |
 | 12 | **[Running It on Your Laptop](Running-It-On-Your-Laptop)** | **Done** | Setup, commands, timings on Munashe's laptop |

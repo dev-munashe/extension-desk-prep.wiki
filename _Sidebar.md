@@ -2,14 +2,14 @@
 
 **Learn the system**
 - [[1 · The Brief|The-Brief]]
+- [[2 · Glossary|Glossary]]
 - [[3 · Code Tour|Code-Tour]]
-- 2 · Glossary _(not started)_
-- 4 · Data layer _(not started)_
-- 5 · MCP server _(not started)_
-- 6 · The agent graph _(not started)_
-- 7 · Citation checks _(not started)_
-- 8 · Officer gate _(not started)_
-- 9 · Evals _(not started)_
+- [[4 · Data Layer|Data-Layer]]
+- [[5 · MCP Server|MCP-Server]]
+- [[6 · The Agent Graph|Agent-Graph]]
+- [[7 · Citation Checks|Citation-Checks]]
+- [[8 · Officer Gate|Officer-Gate]]
+- [[9 · Evals|Evals]]
 
 **Practise**
 - 10 · Practice changes _(not started)_
