@@ -1,5 +1,67 @@
 # 11 · Judge Questions Bank
 
+## Your main Q&A sheet — plain answers
+
+Use this page first. These are not lines to memorise word for word. Know the idea, then say it in your own way. For a two-minute Q&A, keep each answer to about **20–30 seconds**.
+
+### 1. Why not just use a simpler product or chatbot?
+
+> There are simpler tools, and they are useful. A WhatsApp form can collect a report, and a chatbot can give general information. But an officer needs advice for one real household, using their crop, pest, location, weather, prices, and the evidence behind it. Extension Desk brings those pieces together, checks them, then lets the officer decide. That is the part a simple chatbot does not handle well on its own.
+
+### 2. Why does it need an agent?
+
+> The agent helps do the research steps: it looks up the household, the crop, the pest, the weather, and prices. It then prepares a draft. But it does not get the final say. The system checks the evidence, and the officer decides what happens next.
+
+### 3. What makes this different from an ordinary chatbot?
+
+> A normal chatbot can give an answer quickly, but it can also make something up. Our system has to show where the information came from and whether it fits that household. It is built to help an officer do their work, not to replace their judgement.
+
+### 4. What stops the model from giving bad advice?
+
+> We do not trust the model by itself. The system checks that the sources are real and relevant to that household. If the evidence does not fit, the draft should not go forward. Then the officer can still edit, reject, or approve it.
+
+### 5. Does that mean the advice is always correct?
+
+> No. A source can be real and still be misunderstood by the model. That is why the officer sees the evidence and makes the final decision. We are honest about that limit, and we are testing where the system fails.
+
+### 6. What did your testing show?
+
+> It showed that some important checks work, like catching missing or irrelevant evidence. It also showed a serious gap: prompt injection. So we are not saying it is ready to send advice straight to farmers. Fixing that is part of the next step before a pilot.
+
+### 7. Why are you using synthetic data?
+
+> We are using it so we can safely test the whole workflow without pretending we already have permission to use real farmer data. We also use real public weather and price data. A real pilot would need consent, good data rules, and extension officers involved from the start.
+
+### 8. How does the WhatsApp tool fit in?
+
+> WhatsApp is where a field report can be captured in a simple, structured way: the crop, pest, location, and what the farmer needs help with. Extension Desk is the officer-side system that turns that information into a sourced draft. The officer still approves it before anything can go back to the farmer.
+
+### 9. Can this scale beyond one district?
+
+> Yes, the same workflow can be used by more officers, in more districts, and eventually in more languages. But scaling does not mean removing checks. The evidence must still be visible, and the officer must still have the final say.
+
+### 10. What happens next?
+
+> First we close the prompt-injection gap. Then we test with a small number of real extension officers in one district for a season. We want to learn whether it saves time, what officers change, and where they need more control.
+
+### 11. Why not use rules instead of AI?
+
+> Rules are useful, and we already use them for checks. But farming situations change: different crops, pests, locations, seasons, and evidence. The model helps bring that information together into a draft. The rules and the officer are there to keep it accountable.
+
+### 12. Who is this really for?
+
+> It is for extension officers: the local agricultural advisers farmers go to for help with crops, pests, rainfall, and markets. We want to help one officer support more households without losing their judgement or the evidence behind their advice.
+
+### A good answer pattern
+
+1. Answer the question in one sentence.
+2. Give one simple reason or example.
+3. Say the honest limit or next step, if it matters.
+
+Example: “We use synthetic household data because we are still testing safely. It lets us test the workflow without using real farmer details. A real pilot would need consent and proper data rules.”
+
+---
+
 ## What this page covers
 
 Questions judges are likely to ask, each with a **short, true answer** and **what to show** if they say "show me". Practise them out loud. Aim for **30 seconds per answer**: start with the direct answer, then one reason, then stop.
